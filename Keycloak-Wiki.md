@@ -5,3 +5,11 @@
 ## Adding a new user 
 * add-user-keycloak.sh
 
+## Managing realms
+* Top left corner dropdown. Create a new realm - demo
+
+## Managing users
+* Left side bar - Users
+
+##
+
