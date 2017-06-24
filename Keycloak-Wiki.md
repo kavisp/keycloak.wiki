@@ -14,6 +14,6 @@
 * Left side bar - Users
 
 ## The realm url
-'http://localhost:8080/auth/realms/${realm_name}/account' 
+'http://localhost:8080/auth/realms/demo/account' 
 
 
