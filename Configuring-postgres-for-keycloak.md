@@ -7,4 +7,5 @@ Postgres version : 9.6.3
 
 ### Packaging JDBC jar
 Before start, package the jdbc jars into a module and install it into the server. Within the …​/modules/ directory of your Keycloak distribution, you need to create a directory structure to hold your module definition. The convention is use the Java package name of the JDBC driver for the name of the directory structure. For PostgreSQL, create the directory org/postgresql/main. Copy your database driver JAR into this directory and create an empty module.xml file within it too.
+As of now driver version copied is postgresql-9.4.1212.jar
 
