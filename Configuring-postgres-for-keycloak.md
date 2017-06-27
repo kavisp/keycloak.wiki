@@ -11,3 +11,6 @@ As of now driver version copied is **postgresql-9.4.1212.jar**
 
 A sample module.xml file has been added to [gist](https://gist.githubusercontent.com/kavisp/41d769bb2a81a76ac05a214867a055cd/raw/8f42a1e89acdd770b795e2b9b7177a66ab59946b/module.xml)
 
+### Declare and load JDBC driver
+Following changes are done for standalone mode of keycloak server. 
+Modify standalone/configuration/standalone.xml to declare the newly added database driver. A sample standalone.xml is attached in this [standalone.xml](https://gist.github.com/kavisp/0e9e19e927088ade9d3f5c5c6553f7ab)
