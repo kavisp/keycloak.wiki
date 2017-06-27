@@ -14,3 +14,9 @@ View sample [module.xml](https://gist.github.com/kavisp/41d769bb2a81a76ac05a2148
 ### Declare and load JDBC driver
 Following changes are done for standalone mode of keycloak server. 
 Modify standalone/configuration/standalone.xml to declare the newly added database driver. A sample standalone.xml is attached in this [standalone.xml](https://gist.github.com/kavisp/0e9e19e927088ade9d3f5c5c6553f7ab)
+
+### Modify keycloak datasource
+Add datasource for the newly configured database driver. Search for postgresql in attached [standalone.xml](https://gist.github.com/kavisp/0e9e19e927088ade9d3f5c5c6553f7ab)
+
+### Database configurations
+For possible db configuration properties, have a look at this [link](https://keycloak.gitbooks.io/documentation/server_installation/topics/database/hibernate.html)
